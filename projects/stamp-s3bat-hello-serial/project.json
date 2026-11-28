@@ -5,5 +5,9 @@
   "boards": [
     "m5stack/stamp-s3bat"
   ],
-  "upstream": "https://docs.m5stack.com/en/arduino/m5stamp_s3bat/program"
+  "upstream": "https://docs.m5stack.com/en/arduino/m5stamp_s3bat/program",
+  "tags": [
+    "example"
+  ],
+  "author_id": "m5stack"
 }
