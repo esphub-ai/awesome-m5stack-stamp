@@ -1,0 +1,9 @@
+{
+  "id": "6c42b959-3a72-4371-a41d-c24826a3e719",
+  "name": "Stamp-S3Bat Hello Serial",
+  "description": "Print a greeting once per second on the serial console. The SDK connects in parallel using the saved Wi-Fi credentials.",
+  "boards": [
+    "m5stack/stamp-s3bat"
+  ],
+  "upstream": "https://docs.m5stack.com/en/arduino/m5stamp_s3bat/program"
+}

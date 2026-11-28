@@ -1,0 +1,9 @@
+{
+  "id": "e6439d09-e73a-45b0-8e5d-f3d28c15b770",
+  "name": "StamPLC Display",
+  "description": "Cycle the LCD through solid colors, text and basic shapes. Edit the drawing sequence to build a control panel.",
+  "boards": [
+    "m5stack/stamplc"
+  ],
+  "upstream": "https://github.com/m5stack/M5StamPLC/blob/aebe5711205618ec65e885d6e2d93c5c751c23ef/examples/Basic/Display/Display.ino"
+}

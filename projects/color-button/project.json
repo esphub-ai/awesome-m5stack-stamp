@@ -1,0 +1,9 @@
+{
+  "id": "58191726-3501-478a-a48d-07be1b4b044f",
+  "name": "Stamp-S3 Color Button",
+  "description": "Switch the onboard RGB LED color when the Stamp-S3 button is pressed. Edit the palette and event handler.",
+  "boards": [
+    "m5stack/stamp-s3"
+  ],
+  "upstream": "https://github.com/m5stack/STAMP-S3/blob/6b64d431f930ff5e2bd770a07003ac983c24bc3f/examples/Led/Led.ino"
+}
