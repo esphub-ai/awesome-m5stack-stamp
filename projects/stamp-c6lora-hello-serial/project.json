@@ -5,5 +5,9 @@
   "boards": [
     "m5stack/stamp-c6lora"
   ],
-  "upstream": "https://docs.m5stack.com/en/arduino/m5stamp_c6lora/program"
+  "upstream": "https://docs.m5stack.com/en/arduino/m5stamp_c6lora/program",
+  "tags": [
+    "example"
+  ],
+  "author_id": "m5stack"
 }

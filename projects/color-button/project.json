@@ -5,5 +5,9 @@
   "boards": [
     "m5stack/stamp-s3"
   ],
-  "upstream": "https://github.com/m5stack/STAMP-S3/blob/6b64d431f930ff5e2bd770a07003ac983c24bc3f/examples/Led/Led.ino"
+  "upstream": "https://github.com/m5stack/STAMP-S3/blob/6b64d431f930ff5e2bd770a07003ac983c24bc3f/examples/Led/Led.ino",
+  "tags": [
+    "example"
+  ],
+  "author_id": "m5stack"
 }

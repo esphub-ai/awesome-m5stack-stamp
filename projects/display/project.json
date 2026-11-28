@@ -5,5 +5,9 @@
   "boards": [
     "m5stack/stamplc"
   ],
-  "upstream": "https://github.com/m5stack/M5StamPLC/blob/aebe5711205618ec65e885d6e2d93c5c751c23ef/examples/Basic/Display/Display.ino"
+  "upstream": "https://github.com/m5stack/M5StamPLC/blob/aebe5711205618ec65e885d6e2d93c5c751c23ef/examples/Basic/Display/Display.ino",
+  "tags": [
+    "example"
+  ],
+  "author_id": "m5stack"
 }
