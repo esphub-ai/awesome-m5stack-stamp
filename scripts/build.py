@@ -33,10 +33,35 @@ CHIP_IDS = {
 }
 
 BOARDS = {
+    "m5stack/stamp-c3": {
+        "boot_key_gpio": 3,
+        "soc": "esp32c3",
+        "flash_mb": 4,
+        "flash_bus": "quad",
+        "m5_board_id": 134,
+    },
+    "m5stack/stamp-c3u": {
+        "soc": "esp32c3",
+        "flash_mb": 4,
+        "flash_bus": "quad",
+        "m5_board_id": 135,
+    },
+    "m5stack/stamp-c5": {
+        "soc": "esp32c5",
+        "flash_mb": 4,
+        "flash_bus": "quad",
+    },
     "m5stack/stamp-c6lora": {
         "soc": "esp32c6",
         "flash_mb": 16,
         "flash_bus": "quad",
+    },
+    "m5stack/stamp-pico": {
+        "boot_key_gpio": 39,
+        "soc": "esp32",
+        "flash_mb": 4,
+        "flash_bus": "quad",
+        "m5_board_id": 133,
     },
     "m5stack/stamp-s3": {
         "soc": "esp32s3",
@@ -241,6 +266,9 @@ def build_project(
     ]
     if board.get("boot_key"):
         options.append("-DEH_BOOT_KEY=1")
+    if "boot_key_gpio" in board:
+        options.append("-DEH_BOOT_KEY=1")
+        options.append(f"-DEH_BOOT_KEY_GPIO={board['boot_key_gpio']}")
     if "m5_board_id" in board:
         options.append(f"-DEH_M5_BOARD_ID={board['m5_board_id']}")
 
