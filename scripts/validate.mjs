@@ -7,7 +7,11 @@ import { fileURLToPath } from "node:url";
 export const repoRoot = resolve(fileURLToPath(new URL("..", import.meta.url)));
 export const defaultRepoUrl = "https://github.com/esphub-ai/awesome-m5stack-stamp";
 export const supportedBoards = new Set([
+  "m5stack/stamp-c3",
+  "m5stack/stamp-c3u",
+  "m5stack/stamp-c5",
   "m5stack/stamp-c6lora",
+  "m5stack/stamp-pico",
   "m5stack/stamp-s3",
   "m5stack/stamp-s3bat",
   "m5stack/stamplc",

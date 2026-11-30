@@ -6,6 +6,10 @@ EspHub projects and firmware examples for the **M5Stack Stamp** series (`m5stack
 
 | Board ID | Model | SoC | Flash | `m5_board_id` |
 |---|---|---|---|---|
+| `m5stack/stamp-c3` | M5Stack Stamp-C3 | `esp32c3` | 4 MB (Quad) | `134` |
+| `m5stack/stamp-c3u` | M5Stack Stamp-C3U | `esp32c3` | 4 MB (Quad) | `135` |
+| `m5stack/stamp-c5` | M5Stack Stamp-C5 | `esp32c5` | 4 MB (Quad) | — |
+| `m5stack/stamp-pico` | M5Stack Stamp-Pico | `esp32` | 4 MB (Quad) | `133` |
 | `m5stack/stamp-s3` | M5Stack Stamp-S3 | `esp32s3` | 8 MB (Quad) | `136` |
 | `m5stack/stamp-s3bat` | M5Stack Stamp-S3Bat | `esp32s3` | 8 MB (Quad) | — |
 | `m5stack/stamp-c6lora` | M5Stack Stamp C6LoRa | `esp32c6` | 16 MB (Quad) | — |
@@ -32,6 +36,10 @@ Hold the listed button while powering on the board. Keep it pressed until the ap
 
 | Board | Button |
 |---|---|
+| `m5stack/stamp-c3` | User button (GPIO 3) |
+| `m5stack/stamp-c3u` | In-app action. Holding the GPIO 9 button at reset selects ROM download mode. |
+| `m5stack/stamp-c5` | In-app action. Holding BOOT at reset selects ROM download mode. |
+| `m5stack/stamp-pico` | User button (GPIO 39) |
 | `m5stack/stamplc` | BtnB |
 
 For an in-app **Return to EspHub Bootloader** action, include `eh_agent.h` and call `eh_enter_bootloader()` after `eh_agent_start()` succeeds. The device restarts on success. If the call returns an error, report it in the application.
