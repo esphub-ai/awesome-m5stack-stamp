@@ -1,0 +1,22 @@
+menu "Stamp LED Web"
+
+    choice STAMP_LED_WEB_BOARD
+        prompt "Board"
+        default STAMP_LED_WEB_BOARD_C5 if IDF_TARGET_ESP32C5
+        default STAMP_LED_WEB_BOARD_C3
+        help
+            The Stamp board to build for. scripts/build.py selects it through
+            projects/stamp-led-web/sdkconfig.defaults.<board>.
+
+        config STAMP_LED_WEB_BOARD_C3
+            bool "M5Stack Stamp-C3 (SK6812 on GPIO2, button on GPIO3)"
+            depends on IDF_TARGET_ESP32C3
+        config STAMP_LED_WEB_BOARD_C3U
+            bool "M5Stack Stamp-C3U (SK6812 on GPIO2, button on GPIO9)"
+            depends on IDF_TARGET_ESP32C3
+        config STAMP_LED_WEB_BOARD_C5
+            bool "M5Stack Stamp-C5 (blue LED on GPIO28, no user button)"
+            depends on IDF_TARGET_ESP32C5
+    endchoice
+
+endmenu
