@@ -1,0 +1,2 @@
+# Stamp-C3: CH9102 USB-UART bridge, so the console stays on UART0.
+CONFIG_STAMP_LED_WEB_BOARD_C3=y

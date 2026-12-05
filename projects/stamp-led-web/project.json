@@ -1,0 +1,26 @@
+{
+  "id": "c1970b97-3c24-4bb4-8b8f-5131fc71af3d",
+  "name": "Stamp LED Web",
+  "description": "Control the onboard LED of an M5Stack Stamp-C3, Stamp-C3U or Stamp-C5 from its button, a web page or EspHub. On the Stamp-C3 (button on GPIO3) and Stamp-C3U (button on GPIO9) a click moves the SK6812 RGB LED to the next effect (Rainbow, Breathe, Solid, Blink, Candle, Off), a 0.7 s hold picks the next color and a 5 s hold returns to the EspHub Bootloader. The Stamp-C5 has no RGB LED and no user button, so the app dims and animates its blue BOOT LED on GPIO28 (Breathe, Solid, Blink, Candle, Off) from the web page and EspHub only. The web page sets the effect, color and brightness on the LAN at http://<device-ip>/ or from anywhere at https://<device-slug>.esphub.sh through the EspHub tunnel (no PSRAM needed), signed in with the EspHub account that owns the board, and picks up button changes within 2 s. EspHub messages (devices_send) and the led console command do the same. Settings survive a restart. Wi-Fi uses the networks saved in EspHub.",
+  "boards": [
+    "m5stack/stamp-c3",
+    "m5stack/stamp-c3u",
+    "m5stack/stamp-c5"
+  ],
+  "tags": [
+    "interactive"
+  ],
+  "author_id": "esphub",
+  "images": [
+    {
+      "file": "images/cover.png",
+      "is_cover": true
+    },
+    {
+      "file": "images/stamp-c5.png"
+    },
+    {
+      "file": "images/button-timeline.png"
+    }
+  ]
+}

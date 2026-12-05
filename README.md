@@ -15,12 +15,15 @@ EspHub projects and firmware examples for the **M5Stack Stamp** series (`m5stack
 | `m5stack/stamp-c6lora` | M5Stack Stamp C6LoRa | `esp32c6` | 16 MB (Quad) | — |
 | `m5stack/stamplc` | M5Stack StamPLC | `esp32s3` | 8 MB (Quad) | `21` |
 
-## Projects (0)
+## Projects (1)
 
-No native ESP-IDF projects yet. Arduino and UiFlow example ports are not carried in this repository; projects added here are native ESP-IDF apps that pull upstream code through FetchContent with minimal patches.
+Arduino and UiFlow example ports are not carried in this repository. Projects here are native ESP-IDF apps: our own, or upstream code pulled through FetchContent with minimal patches.
 
 | Slug | Name | Boards | EspHub Project ID |
 |---|---|---|---|
+| [`stamp-led-web`](projects/stamp-led-web) | Stamp LED Web | `m5stack/stamp-c3`, `m5stack/stamp-c3u`, `m5stack/stamp-c5` | `c1970b97-3c24-4bb4-8b8f-5131fc71af3d` |
+
+A project can add `sdkconfig.defaults.<board>` (for example `sdkconfig.defaults.stamp-c3u`); `scripts/build.py` appends it after the project's `sdkconfig.defaults` when it builds that board.
 
 ## Local Validation & Build
 
