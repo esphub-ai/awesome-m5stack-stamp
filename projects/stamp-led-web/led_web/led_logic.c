@@ -295,7 +295,7 @@ bool led_settings_apply_json(led_settings_t *settings, bool rgb, const char *jso
                 ok = fail(err, err_len, ONE_COLOR_ERROR);
             }
         } else {
-            ok = fail(err, err_len, "next must be \"effect\" or \"color\"");
+            ok = fail(err, err_len, "next must be effect or color");
         }
     }
     if (ok && (item = cJSON_GetObjectItemCaseSensitive(root, "effect"))) {
